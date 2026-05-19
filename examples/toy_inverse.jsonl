@@ -1,0 +1,5 @@
+{"subject":"Ada Lovelace","relation":"born_in","object":"London","forward_query":"Where was Ada Lovelace born?","inverse_query":"Who was born in London?","answer_id":"Ada Lovelace"}
+{"subject":"Marie Curie","relation":"born_in","object":"Warsaw","forward_query":"Where was Marie Curie born?","inverse_query":"Who was born in Warsaw?","answer_id":"Marie Curie"}
+{"subject":"Alan Turing","relation":"educated_at","object":"King's College, Cambridge","forward_query":"Where did Alan Turing study?","inverse_query":"Who studied at King's College, Cambridge?","answer_id":"Alan Turing"}
+{"subject":"Katherine Johnson","relation":"worked_at","object":"NASA","forward_query":"Where did Katherine Johnson work?","inverse_query":"Who worked at NASA?","answer_id":"Katherine Johnson"}
+

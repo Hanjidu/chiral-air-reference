@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chiral-air-reference"
+version = "0.1.0"
+description = "Reference components for adjoint-induced retrieval experiments."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Hanji Du", email = "aodex@foxmail.com"}]
+dependencies = [
+  "numpy>=1.24",
+  "torch>=2.1",
+  "tqdm>=4.66",
+]
+
+[tool.setuptools]
+packages = ["chiral_air"]
+

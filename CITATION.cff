@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this reference implementation, please cite the associated ICML paper."
+title: "Chiral Symmetry Breaking in Transformers: A Group-Equivariant Framework for Solving the Reversal Curse via Adjoint Manifold Mappings"
+authors:
+  - family-names: Du
+    given-names: Hanji
+year: 2026
+conference:
+  name: International Conference on Machine Learning
+  abbreviation: ICML
+
